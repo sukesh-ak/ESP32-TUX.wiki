@@ -1,1 +1,1 @@
-Welcome to the ESP32-TUX wiki!
+Welcome to the ESP32-TUX Documentation!
