@@ -2,7 +2,7 @@
 - [How to install ESP-IDF](https://github.com/sukesh-ak/ESP32-TUX/wiki#how-to-install-esp-idf)  
 - [Getting Started](https://github.com/sukesh-ak/ESP32-TUX/wiki#getting-started)  
 - [Device Configuration](https://github.com/sukesh-ak/ESP32-TUX/wiki#device-configuration)  
-- [Using WT32-SC01](https://github.com/sukesh-ak/ESP32-TUX/wiki#wt32-sc01-esp32)  
+- [Using WT32-SC01 [ESP32]](https://github.com/sukesh-ak/ESP32-TUX/wiki#wt32-sc01-esp32)  
 - [Using WT32-SC01 Plus [ESP32-S3]](https://github.com/sukesh-ak/ESP32-TUX/wiki#wt32-sc01-plus-esp32-s3)  
 ### [Supported Devices](https://github.com/sukesh-ak/ESP32-TUX/wiki/Supported-Devices)  
 ### [WiFi Provision Config](https://github.com/sukesh-ak/ESP32-TUX/wiki/WiFi-Provision-Config)  
