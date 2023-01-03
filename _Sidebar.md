@@ -1,4 +1,4 @@
-#### [Home](https://github.com/sukesh-ak/ESP32-TUX/wiki)  
+### [Home](https://github.com/sukesh-ak/ESP32-TUX/wiki)  
 > [How to install ESP-IDF](https://github.com/sukesh-ak/ESP32-TUX/wiki#how-to-install-esp-idf)  
 > [Getting Started](https://github.com/sukesh-ak/ESP32-TUX/wiki#getting-started)  
 > [Device Configuration](https://github.com/sukesh-ak/ESP32-TUX/wiki#device-configuration)  
