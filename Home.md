@@ -1,4 +1,4 @@
-# Getting started with ESP32-TUX!
+# ESP32-TUX Documentation!
 _ESP32-TUX - A Touch UX template to get you started._
 
 This project uses `ESP-IDF 5.0` which is the official Espressif SDK.
@@ -15,7 +15,7 @@ Drivers for devices are also installed automatically by the IDF installer.
 
 ![image](https://user-images.githubusercontent.com/53081362/210379089-e8cb1226-57fe-47b0-93bc-eabf95acfdd6.png)
 
-## Device Setup
+## Getting Started
 **Open `IDF Terminal`**
 - If IDF was installed through IDF VS Code Extension: Click on the bottom bar in VS Code to open IDF Terminal.
 - If IDF was installed manually: Open IDF Terminal from shortcut menu.   
