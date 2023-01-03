@@ -1,6 +1,6 @@
-[Home]()  
-[Supported Devices](Supported-Devices)  
-WiFi Provision Config  
-Weather Config  
-OTA Config  
-SNTP Config  
+#### [Home]()  
+#### [Supported Devices](Supported-Devices)  
+#### [WiFi Provision Config](WiFi-Provision-Config)  
+#### [Weather Config](Weather-Config)  
+#### [OTA Config](OTA-Config)  
+#### [SNTP Config](SNTP-Config)  
