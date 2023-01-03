@@ -1,4 +1,4 @@
-#### [Home]()  
+#### [Home](https://github.com/sukesh-ak/ESP32-TUX/wiki)  
 #### [Supported Devices](https://github.com/sukesh-ak/ESP32-TUX/wiki/Supported-Devices)  
 #### [WiFi Provision Config](https://github.com/sukesh-ak/ESP32-TUX/wiki/WiFi-Provision-Config)  
 #### [Weather Config](https://github.com/sukesh-ak/ESP32-TUX/wiki/Weather-Config)  
