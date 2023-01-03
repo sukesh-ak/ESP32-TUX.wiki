@@ -8,12 +8,18 @@ There are different ways to install ESP-IDF explained [here](https://docs.espres
 2. Install ESP-IDF manually and then once VS Code IDF extension is installed, it will automatically configure the paths from the extension configuration page.
 3. Clone the `IDF 5.0 release` branch version of the [IDF Github repo](https://github.com/espressif/esp-idf) - only for experts.
 
-On Windows make sure to install `Windows Terminal` from the Store for convenience.
-IDF installer will automatically create a shortcut in the Start menu. 
-If `Windows Terminal` is installed, then an entry for IDF will be there as well.
-Drivers for devices are also installed automatically by the IDF installer.
+Drivers for devices are also installed automatically by the IDF installer.  
+On Windows, make sure to install `Windows Terminal` from the Store for convenience.  
 
+IDF installer will automatically create a shortcut in the Start menu.   
 ![image](https://user-images.githubusercontent.com/53081362/210379089-e8cb1226-57fe-47b0-93bc-eabf95acfdd6.png)
+
+If `Windows Terminal` is installed, then an entry for IDF will be there as well.  
+![image](https://user-images.githubusercontent.com/53081362/210389999-506064ec-ede5-482b-839a-c903e9fac343.png)
+
+
+
+
 
 ## Getting Started
 **Open `IDF Terminal`**
