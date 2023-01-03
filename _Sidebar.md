@@ -1,5 +1,5 @@
 #### [Home]()  
-#### [Supported Devices](Supported-Devices)  
+#### [Supported Devices](wiki/Supported-Devices)  
 #### [WiFi Provision Config](WiFi-Provision-Config)  
 #### [Weather Config](Weather-Config)  
 #### [OTA Config](OTA-Config)  
