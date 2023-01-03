@@ -1,4 +1,5 @@
 #### [Home](https://github.com/sukesh-ak/ESP32-TUX/wiki)  
+> [How to install ESP-IDF](https://github.com/sukesh-ak/ESP32-TUX/wiki#how-to-install-esp-idf)
 #### [Supported Devices](https://github.com/sukesh-ak/ESP32-TUX/wiki/Supported-Devices)  
 #### [WiFi Provision Config](https://github.com/sukesh-ak/ESP32-TUX/wiki/WiFi-Provision-Config)  
 #### [Weather Config](https://github.com/sukesh-ak/ESP32-TUX/wiki/Weather-Config)  
