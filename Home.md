@@ -21,7 +21,7 @@ Drivers for devices are also installed automatically by the IDF installer.
 - If IDF was installed manually: Open IDF Terminal from shortcut menu.   
 _The above method is required to make sure the environment variables required for ESP-IDF are setup for compile, flashing etc_
 
-### Device: WT32-SC01 [ESP32]
+### Using WT32-SC01 [ESP32]
 ```bash
 # Configure device settings
 idf.py menuconfig
@@ -46,7 +46,7 @@ idf.py -p <YOUR-SERIAL-PORT> flash monitor
 
 
 
-### Device: WT32-SC01 Plus [ESP32-S3]
+### Using WT32-SC01 Plus [ESP32-S3]
 _work in progress_
 
 
