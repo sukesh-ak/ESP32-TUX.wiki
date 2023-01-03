@@ -15,23 +15,28 @@ Drivers for devices are also installed automatically by the IDF installer.
 
 ![image](https://user-images.githubusercontent.com/53081362/210379089-e8cb1226-57fe-47b0-93bc-eabf95acfdd6.png)
 
-## Setting your device
-1. Open `IDF Terminal`
+## Device Setup
+**Open `IDF Terminal`**
 - If IDF was installed through IDF VS Code Extension: Click on the bottom bar in VS Code to open IDF Terminal.
 - If IDF was installed manually: Open IDF Terminal from shortcut menu.   
 _The above method is required to make sure the environment variables required for ESP-IDF are setup for compile, flashing etc_
+
+## Device Configuration
+Device Configuration using `idf.py menuconfig`
+![image](https://user-images.githubusercontent.com/6856673/209997757-21437d0e-c3b9-4fec-b349-2ec07e31e809.png)
 
 ### Using WT32-SC01 [ESP32]
 ```bash
 # Configure device settings
 idf.py menuconfig
 
+
 # Navigate to `ESP32-TUX Configuration > Device Config > Select the device`
 # Select Wireless-Tag WT32-SC01 from the device list
 # Change `partitons/partition-8MB.csv` to `partitons/partition-4MB.csv` if your device came with 4MB Flash.
 ```
 
-![image](https://user-images.githubusercontent.com/6856673/209997757-21437d0e-c3b9-4fec-b349-2ec07e31e809.png)
+
 Device selection needs to be done from `menuconfig` and it will create `sdkconfig` file which will merge the content of device specific defaults in the root folder + the ones IDF has with additional configuration related to ESP32-TUX application.
 
 ```bash
