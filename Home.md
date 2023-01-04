@@ -1,9 +1,18 @@
 # ESP32-TUX Documentation Wiki!
-_ESP32-TUX - A Touch UX template to get you started._
+_ESP32-TUX - A Touch UX template to get you started.
 
 This project uses `ESP-IDF 5.0` which is the official Espressif SDK.
-## How to install ESP-IDF
-There are different ways to install ESP-IDF explained [here](https://docs.espressif.com/projects/esp-idf/en/v5.0/esp32/get-started/index.html) for Windows, Linux and Mac
+
+## How to install ESP-IDF 5.0 (released version)
+Official ESP-IDF installation instructions below
+
+- Linux/Mac:
+    https://docs.espressif.com/projects/esp-idf/en/v5.0/esp32/get-started/linux-macos-setup.html
+- Windows:
+    https://docs.espressif.com/projects/esp-idf/en/v5.0/esp32/get-started/windows-setup.html
+
+There are different ways to install ESP-IDF for Windows, Linux and Mac.
+
 1. Through VS Code IDF extension
 2. Install ESP-IDF manually and then once VS Code IDF extension is installed, it will automatically configure the paths from the extension configuration page.
 3. Clone the `IDF 5.0 release` branch version of the [IDF Github repo](https://github.com/espressif/esp-idf) - only for experts.
