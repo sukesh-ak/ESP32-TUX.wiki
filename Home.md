@@ -18,9 +18,6 @@ If `Windows Terminal` is installed, then an entry for IDF will be there as well.
 ![image](https://user-images.githubusercontent.com/53081362/210389999-506064ec-ede5-482b-839a-c903e9fac343.png)
 
 
-
-
-
 ## Getting Started
 **Open `IDF Terminal`**
 - If IDF was installed through IDF VS Code Extension: Click on the bottom bar in VS Code to open IDF Terminal.
@@ -28,46 +25,29 @@ If `Windows Terminal` is installed, then an entry for IDF will be there as well.
 _The above method is required to make sure the environment variables required for ESP-IDF are setup for compile, flashing etc_
 
 ## Device Configuration
-Device Configuration using `idf.py menuconfig`
-![image](https://user-images.githubusercontent.com/6856673/209997757-21437d0e-c3b9-4fec-b349-2ec07e31e809.png)
 
-### WT32-SC01 [ESP32]
-```bash
-# Configure device settings
-idf.py menuconfig
+Watch the walkthrough which explains the 3 easy steps required to get it working
+[![asciicast](https://asciinema.org/a/549415.svg)](https://asciinema.org/a/549415)
 
+## Explore the remaining Configuration options
 
-# Navigate to `ESP32-TUX Configuration > Device Config > Select the device`
-# Select Wireless-Tag WT32-SC01 from the device list
-# Change `partitons/partition-8MB.csv` to `partitons/partition-4MB.csv` if your device came with 4MB Flash.
-```
+Run `idf.py menuconfig` to configure other settings under `ESP32-TUX Configuration` including
+- WiFi Provisioning using Mobile App - [Android App](https://play.google.com/store/apps/details?id=com.espressif.provsoftap) and [iPhone App](https://apps.apple.com/in/app/esp-softap-provisioning/id1474040630)
+- MQTT Config (work-in-progress)
+- SNTP Config
+- OTA Config
+- Weather Config
 
+### Important customization configuration
+- ESP32-TUX Configuration > SNTP Config > Timezone settings (Refer Wikipedia [here](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones))
+- ESP32-TUX Configuration > OTA Config > OTA URL settings (use local python [webserver.py](webserver.py))
+- ESP32-TUX Configuration > Weather Config > Weather Location (Test the location [here](https://openweathermap.org/find))
+- ESP32-TUX Configuration > Weather Config > Weather Units
+- ESP32-TUX Configuration > Weather Config > Weather API Key (Register for free API Key from [OpenWeatherMap](https://openweathermap.org/api))
 
-Device selection needs to be done from `menuconfig` and it will create `sdkconfig` file which will merge the content of device specific defaults in the root folder + the ones IDF has with additional configuration related to ESP32-TUX application.
-
-```bash
-# Build the firmware
-idf.py build
-```
-
-```bash
-# Flash the firmware and monitor serial output
-idf.py -p <YOUR-SERIAL-PORT> flash monitor
-```
-
-
-
-### WT32-SC01 Plus [ESP32-S3]
-_work in progress_
-
-### ESP32S3SPI35 [ESP32-S3]
-_work in progress_
-
-### ESP32S335D [ESP32-S3]
-_work in progress_
-
-
-
-
-
+&NewLine;  
+&NewLine;  
+&NewLine;  
+&NewLine;  
+&NewLine;  
 _Thanks to [Zachary Vorhies](https://github.com/zackees) for his doc contributions_
