@@ -11,3 +11,4 @@
 ### [OTA Config](https://github.com/sukesh-ak/ESP32-TUX/wiki/OTA-Config)  
 ### [SNTP Config](https://github.com/sukesh-ak/ESP32-TUX/wiki/SNTP-Config)  
 ### [Web Installer](https://github.com/sukesh-ak/ESP32-TUX/wiki/ESP32-TUX-Web-Installer)  
+### [Tips & Tricks](https://github.com/sukesh-ak/ESP32-TUX/wiki/Tips-and-Tricks)
