@@ -2,7 +2,7 @@
 - [How to install ESP-IDF](https://github.com/sukesh-ak/ESP32-TUX/wiki#how-to-install-esp-idf)  
 - [Getting Started with ESP32-TUX](https://github.com/sukesh-ak/ESP32-TUX/wiki#getting-started-with-esp32-tux)  
 - [Device Configuration [Video]](https://github.com/sukesh-ak/ESP32-TUX/wiki#device-configuration)  
-- [Other Config Options](https://github.com/sukesh-ak/ESP32-TUX/wiki#explore-the-remaining-configuration-options)  
+- [Other Customization](https://github.com/sukesh-ak/ESP32-TUX/wiki#explore-the-remaining-configuration-options)  
 
 ### [Supported Device Comparison](https://github.com/sukesh-ak/ESP32-TUX/wiki/Supported-Devices)  
 ### [How to use TUX_PANEL Widget](https://github.com/sukesh-ak/ESP32-TUX/wiki/How-to-use-TUX_PANEL-Widget)
