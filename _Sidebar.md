@@ -5,6 +5,7 @@
 - [Other Config Options](https://github.com/sukesh-ak/ESP32-TUX/wiki#explore-the-remaining-configuration-options)  
 
 ### [Supported Device Comparison](https://github.com/sukesh-ak/ESP32-TUX/wiki/Supported-Devices)  
+### [How to use TUX_PANEL Widget](https://github.com/sukesh-ak/ESP32-TUX/wiki/How-to-use-TUX_PANEL-Widget)
 ### [WiFi Provision Config](https://github.com/sukesh-ak/ESP32-TUX/wiki/WiFi-Provision-Config)  
 ### [Weather Config](https://github.com/sukesh-ak/ESP32-TUX/wiki/Weather-Config)  
 ### [OTA Config](https://github.com/sukesh-ak/ESP32-TUX/wiki/OTA-Config)  
