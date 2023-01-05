@@ -1,5 +1,5 @@
 # ESP32-TUX Documentation Wiki!
-_ESP32-TUX - A Touch UX template to get you started.
+_ESP32-TUX - A Touch UX template to get you started._
 
 This project uses `ESP-IDF 5.0` which is the official Espressif SDK.
 
