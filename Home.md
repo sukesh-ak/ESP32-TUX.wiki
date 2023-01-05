@@ -4,7 +4,7 @@ _ESP32-TUX - A Touch UX template to get you started.
 This project uses `ESP-IDF 5.0` which is the official Espressif SDK.
 
 ## How to install ESP-IDF 5.0 (released version)
-Official ESP-IDF installation instructions below
+Official ESP-IDF installation instructions link below
 
 - Linux/Mac:
     https://docs.espressif.com/projects/esp-idf/en/v5.0/esp32/get-started/linux-macos-setup.html
@@ -15,7 +15,7 @@ There are different ways to install ESP-IDF for Windows, Linux and Mac.
 
 1. Through VS Code IDF extension
 2. Install ESP-IDF manually and then once VS Code IDF extension is installed, it will automatically configure the paths from the extension configuration page.
-3. Clone the `IDF 5.0 release` branch version of the [IDF Github repo](https://github.com/espressif/esp-idf) - only for experts.
+3. Clone the `IDF 5.0 release` branch version of the [IDF Github repo](https://github.com/espressif/esp-idf) - `[Experts Only]`.
 
 Drivers for devices are also installed automatically by the IDF installer.  
 On Windows, make sure to install `Windows Terminal` from the Store for convenience.  
@@ -29,13 +29,13 @@ If `Windows Terminal` is installed, then an entry for IDF will be there as well.
 
 ## Getting Started with ESP32-TUX
 **Open `IDF Terminal`**
-- If IDF was installed through IDF VS Code Extension: Click on the bottom bar in VS Code to open IDF Terminal.
-- If IDF was installed manually: Open IDF Terminal from shortcut menu.   
+- If `ESP-IDF` was installed through IDF VS Code Extension: Click on the bottom bar terminal icon in VS Code to open `ESP-IDF Terminal`.
+- If `ESP-IDF` was installed [manually](https://idf.espressif.com/): Open `ESP-IDF Terminal` from shortcut menu.   
 _The above method is required to make sure the environment variables required for ESP-IDF are setup for compile, flashing etc_
 
 ## Device Configuration
 
-Watch the walkthrough which explains the 3 easy steps required to get it working
+Watch the walkthrough which explains the 4 easy steps (clone, menuconfig, build, flash) required to get it working
 [![asciicast](https://asciinema.org/a/549415.svg)](https://asciinema.org/a/549415)
 
 ## Explore the remaining Configuration options
