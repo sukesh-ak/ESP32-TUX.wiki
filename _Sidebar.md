@@ -1,6 +1,6 @@
 ### [Home](https://github.com/sukesh-ak/ESP32-TUX/wiki)  
 - [How to install ESP-IDF](https://github.com/sukesh-ak/ESP32-TUX/wiki#how-to-install-esp-idf)  
-- [Getting Started](https://github.com/sukesh-ak/ESP32-TUX/wiki#getting-started)  
+- [Getting Started with ESP32-TUX](https://github.com/sukesh-ak/ESP32-TUX/wiki#getting-started-with-esp32-tux)  
 - [Device Configuration [Video]](https://github.com/sukesh-ak/ESP32-TUX/wiki#device-configuration)  
 - [Other Config Options](https://github.com/sukesh-ak/ESP32-TUX/wiki#explore-the-remaining-configuration-options)  
 
