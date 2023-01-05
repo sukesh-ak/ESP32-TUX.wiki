@@ -27,7 +27,7 @@ If `Windows Terminal` is installed, then an entry for IDF will be there as well.
 ![image](https://user-images.githubusercontent.com/53081362/210389999-506064ec-ede5-482b-839a-c903e9fac343.png)
 
 
-## Getting Started
+## Getting Started with ESP32-TUX
 **Open `IDF Terminal`**
 - If IDF was installed through IDF VS Code Extension: Click on the bottom bar in VS Code to open IDF Terminal.
 - If IDF was installed manually: Open IDF Terminal from shortcut menu.   
